@@ -1,0 +1,24 @@
+﻿"Date Printed: Wednesday, August 27, 2025 12:48:23 PM",,,,,,,,,,,,,
+"Title: ""PrEP coverage and number of persons prescribed | 2022 | 2023 | United States | All races/ethnicities | Female | Male | 13-24 | 25-34 | 35-44 | 45-54 | 55-64 | 65+""""",,,,,,,,,,,,,
+Footnote(s): PrEP coverage͵ reported as a percentage͵ is calculated as the number of persons aged ≥16 years classified as having been prescribed PrEP divided by the estimated number of persons aged ≥16 years who had indications for PrEP. To allow for comparison with other HIV indicators͵ data are presented for ≥13‒ and 13‒24-year-olds͵ but represent ≥16‒ and 16‒24-years-olds͵ respectively. CDC has paused PrEP coverage reporting to determine the best methodology for calculating PrEP coverage͵ and to update PrEP coverage estimates using updated methods and sources. Until updated PrEP coverage estimates are published͵ CDC advises against citing specific PrEP coverage data points͵ as historical estimates will be updated.,,,,,,,,,,,,,
+   NA - Not Applicable.,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+Indicator,Year,Geography,FIPS,Age Group,Race/Ethnicity,Sex,Cases,Percent,Population,hiv_test_6m,hiv_test_12m,retention_6m,cases_ll
+PrEP coverage and number of persons prescribed,2022,United States,NA,45-54,All races/ethnicities,Women,"4,270",9.6,"44,400",0.86,0.92,0.4,3825.92
+PrEP coverage and number of persons prescribed,2022,United States,NA,35-44,All races/ethnicities,Women,"7,916",14.3,"55,370",0.86,0.92,0.4,7092.736
+PrEP coverage and number of persons prescribed,2022,United States,NA,25-34,All races/ethnicities,Women,"11,660",19.3,"60,420",0.86,0.92,0.4,10447.36
+PrEP coverage and number of persons prescribed,2022,United States,NA,13-24,All races/ethnicities,Women,"6,134",20.3,"30,230",0.86,0.92,0.4,5496.064
+PrEP coverage and number of persons prescribed,2022,United States,NA,45-54,All races/ethnicities,Male,"49,120",38.3,"128,230",0.86,0.92,0.4,44011.52
+PrEP coverage and number of persons prescribed,2022,United States,NA,35-44,All races/ethnicities,Male,"100,921",55.3,"182,390",0.86,0.92,0.4,90425.216
+PrEP coverage and number of persons prescribed,2022,United States,NA,25-34,All races/ethnicities,Male,"160,389",43,"373,140",0.86,0.92,0.4,143708.544
+PrEP coverage and number of persons prescribed,2022,United States,NA,13-24,All races/ethnicities,Male,"51,775",24,"215,820",0.86,0.92,0.4,46390.4
+PrEP coverage and number of persons prescribed,2022,United States,NA,45-54,All races/ethnicities,MSW,982.4,,,0.86,0.92,0.4,880.2304
+PrEP coverage and number of persons prescribed,2022,United States,NA,35-44,All races/ethnicities,MSW,2018.42,,,0.86,0.92,0.4,1808.50432
+PrEP coverage and number of persons prescribed,2022,United States,NA,25-34,All races/ethnicities,MSW,3207.78,,,0.86,0.92,0.4,2874.17088
+PrEP coverage and number of persons prescribed,2022,United States,NA,13-24,All races/ethnicities,MSW,1035.5,,,0.86,0.92,0.4,927.808
+PrEP coverage and number of persons prescribed,2022,United States,NA,45-54,All races/ethnicities,MSM,"48,138",,,0.86,0.92,0.4,40490.5984
+PrEP coverage and number of persons prescribed,2022,United States,NA,35-44,All races/ethnicities,MSM,"98,903",,,0.86,0.92,0.4,83191.19872
+PrEP coverage and number of persons prescribed,2022,United States,NA,25-34,All races/ethnicities,MSM,"157,181",,,0.86,0.92,0.4,132211.8605
+PrEP coverage and number of persons prescribed,2022,United States,NA,13-24,All races/ethnicities,MSM,"50,740",,,0.86,0.92,0.4,42679.168

@@ -47,3 +47,17 @@ po/*~
 
 # RStudio Connect folder
 rsconnect/
+
+# ---- project-specific ----
+# old versions and earlier outputs (kept locally, not in the repository)
+archive/
+# model fits and generated outputs (regenerate with run_all.R)
+/fit_*.RDS
+/output*/
+# OS and Office lock files
+.DS_Store
+~$*
+*.docx
+*.doc
+*.pdf
+*.pptx
