@@ -24,10 +24,10 @@ trend_plot <- function(df) {
     facet_grid(population ~ age) +
     scale_y_continuous(labels = scales::percent_format(), limits = c(0, 1)) +
     geom_vline(xintercept = 2024.5, linetype = "dashed", colour = "grey60") +   # end of calibration data
-    scale_x_continuous(breaks = c(2000, 2010, 2020)) +
+    scale_x_continuous(breaks = seq(2000, 2025, by = 5)) +
     coord_cartesian(xlim = x_rng) +
     labs(x = "Year", y = "Proportion") + mytheme3 +
-    theme(legend.position = "none", axis.text.x = element_text(size = 8, angle = 0, hjust = 0.5), panel.spacing.x = unit(0.4, "cm"))
+    theme(legend.position = "none", axis.text.x = element_text(size = 8, angle = 90, hjust = 1, vjust = 0.5), panel.spacing.x = unit(0.4, "cm"))
 }
 
 ################################
